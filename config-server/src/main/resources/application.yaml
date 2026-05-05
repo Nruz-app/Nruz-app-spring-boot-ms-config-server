@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///C:/microservices-ecommerce/config-data
+          clone-on-start: true
+          default-label: main
+          #skip-pull: true
+
+server:
+  port: 8888

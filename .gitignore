@@ -1,0 +1,7 @@
+
+/discovery-server
+/inventory-service
+/order-service
+/notification-service
+/product-service
+.docker-compose.yml
